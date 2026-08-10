@@ -1,0 +1,1 @@
+const portrait=document.querySelector('.frame');document.addEventListener('mousemove',e=>{if(innerWidth<800||!portrait)return;const x=(e.clientX/innerWidth-.5)*5,y=(e.clientY/innerHeight-.5)*5;portrait.style.transform=`rotate(2deg) translate(${x}px,${y}px)`});
